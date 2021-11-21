@@ -1,4 +1,11 @@
-Current problems in code:
+# Current problems in design:
+
+someone who attacks first, most of the time applies effects making enemy less likely to apply their effects back
+making each fight have a big advantage for the attacker
+
+
+
+# Current problems in code:
 
 using static int  in balance, makes it nearly impossible to prepare tests for balance, because we cannot change those variables i quess.
 
