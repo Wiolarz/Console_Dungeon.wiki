@@ -13,3 +13,5 @@ changing input to not require ENTER
 i have talked with few java developers and it can be done, but it's really hard. We shouldn't think about it now. Because it might be easier to even create whole GUI, with buttons to press.
 
 Creating exe file to show this project to somone: it can be done, but the ame story as with better input.
+
+"Monsters" quest doesn't count monsters killed during a fight, it counts only if we win the fight.
