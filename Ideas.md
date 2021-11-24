@@ -2,21 +2,20 @@ This is a place to post vague ideas before they are ready to be posted in ISSUES
 
 
 
+Events which occur when you make important story decision.
 
 
+Moving on a world map
 
-Copy pasted similar file from GITLAB:
 
-
-Moving on a world map progresses time.
-
-There could be changes depending on time of the day, and also events that might occur related to the pass of time. Such as quest to save a kidnapped villigers might automaticcly fail after a 4 days.
+There could be changes depending on time of the day, and also events that might occur related to the pass of time.
 {
 Diffrent mosnter depending on day-night cycle ex. goblin at day, demon at night.
 }
-Random types of attack for single monster.
-Random version of monster.
-Events which occur when you make important story decision.
+
+
+different mosnters, more types of attacks for them
+
 For ex. You ve killed Dark lord. After that the first night will be so called bloody moon night in which Demons get + 5dmg and + 10hp.
 Mechanic idea :
 You may receive an item with "big" damage which will allow you to survive bloody night.
